@@ -1,0 +1,10 @@
+{
+  "name": "stellarscope-platform",
+  "version": "0.39.0",
+  "private": true,
+  "description": "Stellarscope accessible astronomy booking platform starter with secure API",
+  "main": "src/server.js",
+  "scripts": {"start":"node src/server.js", "dev":"node --watch src/server.js", "check":"node --check src/server.js"},
+  "engines":{"node":">=20"},
+  "dependencies":{"bcryptjs":"^2.4.3","better-sqlite3":"^11.7.0","cookie-parser":"^1.4.7","dotenv":"^16.4.7","express":"^4.21.2","helmet":"^8.0.0","express-rate-limit":"^7.5.0"}
+}
